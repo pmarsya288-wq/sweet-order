@@ -199,6 +199,12 @@ footer {
     .hero h1 {
         font-size: 35px;
     }
+    /* Tampilan responsif untuk layar kecil */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+}
 
     .product-grid {
         grid-template-columns: repeat(2, 1fr);
